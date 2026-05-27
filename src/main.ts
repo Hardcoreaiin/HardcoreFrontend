@@ -1,9 +1,7 @@
+import { mount } from "svelte";
 import App from "./App.svelte";
 import "./App.css";
 
-// Initialize Svelte app
-const app = new App({
-  target: document.getElementById("root")!
+mount(App, {
+  target: document.getElementById("root")!   // <-- the exclamation ensures a non‑null target
 });
-
-export default app;
